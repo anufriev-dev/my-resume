@@ -3,10 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мой сайт</title>
+  <title>Main</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/Comic.ttf"  />
 </head>
+<style>
+    @font-face {
+        font-family: 'Comic';
+        src: url('/Comic.ttf');
+    }
+    * {
+        font-family: "Comic",  sans-serif;
+    }
+    a {
+        display: block;
+        margin-top: 10px;
+        color: black;
+    }
+    a:visited {
+        color: black;
+    }
+    a:hover {
+        color: blue;
+    }
+    a:active {
+        color: orange;
+    }
+</style>
 <body>
-  <a href="/resume.pdf">resume</a>
+    <h1>Личный сайт</h1>
+    <p>Создатель: Ануфриев Георгий Дмитриевич</p>
+    <hr>
+    <h3>Полезные линки</h3>
+    <ul>
+        <li><a target="_blank" href="/resume.pdf">Моё резюме</a></li>
+        <li><a target="_blank" href="https://nickname76.github.io/russian-swears/">Блядословник</a></li>
+    </ul>
+    <hr>
+    <p>Копи Лефт 2026</p>
 </body>
 </html>
