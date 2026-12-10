@@ -1,0 +1,20 @@
+    @font-face {
+        font-family: 'Comic';
+        src: url('/Comic.ttf');
+    }
+    * {
+        font-family: "Comic",  sans-serif;
+        box-sizing: border-box;
+    }
+    a {
+        color: black;
+    }
+    a:visited {
+        color: black;
+    }
+    a:hover {
+        color: blue;
+    }
+    a:active {
+        color: orange;
+    }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D object</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/Comic.ttf" />
+    <link rel="stylesheet" href="/general.css" />
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-width: 1200px;
+            gap: 40px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        .text {
+            padding: 20px;
+        }
+
+        .iframe {
+            grid-column: span 2;
+        }
+
+        .three-d-object {
+            width: 100%;
+            height: 450px;
+            border-radius: 14px;
+        }
+        #video-link {
+            color: red;
+        }
+        #video-link:hover {
+            color: blue;
+        }
+        #video-link:active {
+            color: orange;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            /* .text {
+                grid-row: 2;
+            } */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <article class="text">
+            <h1 class="text-head">Деревянные тиски</h1>
+            <p class="text-">Универсальный инструмент для переплётного дела. Позволяет фиксировать бумажные изделия по
+                разным причинам. Я использую их для ровной подрезки краёв, когда делаю карманные блокноты.</p>
+            <p>Более подробно, в <a id="video-link" target="_blank" href="https://www.youtube.com/watch?v=vHH81toEeeE">этом</a> видео.
+            </p>
+            <p><a  target="_blank" href="/">&lt;— Вернуться назад </a></p>
+        </article>
+        <model-viewer
+            src="/model.glb"
+            ios-src="https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
+            alt="3D"
+            camera-controls
+            shadow-intensity="1"
+            touch-action="pan-y"
+            camera-orbit="20deg 83deg 80%"
+            class="three-d-object">
+        </model-viewer>
+    </div>
+
+    <script type="module" src="/model-viewer.js"></script>
+</body>
+
+</html>
