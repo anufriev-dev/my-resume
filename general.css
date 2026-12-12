@@ -7,14 +7,11 @@
         box-sizing: border-box;
     }
     a {
-        color: black;
-    }
-    a:visited {
-        color: black;
-    }
-    a:hover {
         color: blue;
     }
+    a:hover {
+        color: red;
+    }
     a:active {
-        color: orange;
+        color: green;
     }
